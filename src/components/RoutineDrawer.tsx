@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { ArrowDown, ArrowUp, Play, Sparkles, Trash2, X } from 'lucide-react';
 import { CATEGORY_MAP } from '../data/categories';
-import type { RoutineFocusId, VocalVideo, VoiceType } from '../types/vocal';
+import type { RoutineDurationMinutes, RoutineFocusId, VocalVideo, VoiceType } from '../types/vocal';
 import {
   formatDurationTotal,
   getThumbnailUrl,
+  ROUTINE_DURATION_OPTIONS,
   ROUTINE_PRESET_MAP,
   ROUTINE_PRESETS,
 } from '../utils/formatters';
@@ -23,7 +24,7 @@ interface RoutineDrawerProps {
   onGenerateRoutine: (
     focus: RoutineFocusId,
     voice: VoiceType | 'any',
-    minutes: 5 | 10 | 15 | 20,
+    minutes: RoutineDurationMinutes,
     useAllChannels: boolean
   ) => void;
 }
@@ -43,7 +44,7 @@ export function RoutineDrawer({
 }: RoutineDrawerProps) {
   const [genFocus, setGenFocus] = useState<RoutineFocusId>(activeRoutineFocus ?? 'equilibrada');
   const [genVoice, setGenVoice] = useState<VoiceType | 'any'>('any');
-  const [genMinutes, setGenMinutes] = useState<5 | 10 | 15 | 20>(10);
+  const [genMinutes, setGenMinutes] = useState<RoutineDurationMinutes>(15);
   const [useAllChannels, setUseAllChannels] = useState<boolean>(true);
 
   if (!open) return null;
@@ -142,13 +143,14 @@ export function RoutineDrawer({
               <select
                 className="select-control"
                 value={genMinutes}
-                onChange={(e) => setGenMinutes(Number(e.target.value) as 5 | 10 | 15 | 20)}
+                onChange={(e) => setGenMinutes(Number(e.target.value) as RoutineDurationMinutes)}
                 aria-label="Duración objetivo de la rutina"
               >
-                <option value={5}>~5 min</option>
-                <option value={10}>~10 min</option>
-                <option value={15}>~15 min</option>
-                <option value={20}>~20 min</option>
+                {ROUTINE_DURATION_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
               </select>
             </div>
 

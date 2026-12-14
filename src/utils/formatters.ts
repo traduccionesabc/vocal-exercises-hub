@@ -1,6 +1,7 @@
 import type {
   CategoryId,
   DurationBucket,
+  RoutineDurationMinutes,
   RoutineFocusId,
   RoutinePreset,
   VocalVideo,
@@ -316,21 +317,37 @@ export const ROUTINE_PRESET_MAP: Record<RoutineFocusId, RoutinePreset> = Object.
   ROUTINE_PRESETS.map((p) => [p.id, p])
 ) as Record<RoutineFocusId, RoutinePreset>;
 
+export const ROUTINE_DURATION_OPTIONS: { value: RoutineDurationMinutes; label: string }[] = [
+  { value: 5, label: '~5 min' },
+  { value: 10, label: '~10 min' },
+  { value: 15, label: '~15 min' },
+  { value: 20, label: '~20 min' },
+  { value: 30, label: '~30 min' },
+  { value: 45, label: '~45 min' },
+  { value: 60, label: '~1 hora (60 min)' },
+  { value: 90, label: '~1 h 30 min (90 min)' },
+  { value: 120, label: '~2 horas (120 min)' },
+];
+
 /**
- * Genera una rutina vocal personalizada según objetivo de entrenamiento, tipo de voz y duración.
+ * Genera una rutina vocal personalizada según objetivo de entrenamiento, tipo de voz y duración (5 min a 2 h).
+ * En sesiones largas (>= 30 min) incluye también vídeos extensos y rutinas guiadas largas.
  */
 export function generateTargetedRoutine(
   videos: VocalVideo[],
   focus: RoutineFocusId,
   voicePreference: VoiceType | 'any',
-  targetMinutes: 5 | 10 | 15 | 20
+  targetMinutes: RoutineDurationMinutes
 ): VocalVideo[] {
   const preset = ROUTINE_PRESET_MAP[focus] ?? ROUTINE_PRESETS[0];
+  const isExtendedSession = targetMinutes >= 30;
 
   const eligible = videos.filter((v) => {
     const formatOk =
       v.format === 'exercise' ||
       (preset.allowTheoryEar && v.format === 'theory_ear') ||
+      (isExtendedSession && v.format === 'routine') ||
+      (isExtendedSession && focus === 'equilibrada' && v.format === 'theory_ear') ||
       (preset.allowCoolDownRoutines &&
         v.format === 'routine' &&
         /(cool ?down|enfriamiento|recovery|gentle)/i.test(v.title));
@@ -339,31 +356,62 @@ export function generateTargetedRoutine(
     return v.voiceType === voicePreference || v.voiceType === 'all';
   });
 
-  const progression =
-    targetMinutes === 5
+  const baseProgression =
+    targetMinutes <= 5
       ? preset.stepsShort
-      : targetMinutes === 10
+      : targetMinutes <= 10
         ? preset.stepsMedium
         : preset.stepsLong;
 
+  // For long sessions (30–120 min), prepend/interleave full warmups where appropriate
+  const progression: CategoryId[] =
+    isExtendedSession && (focus === 'equilibrada' || focus === 'pre-actuacion')
+      ? ['rutinas-calentamiento', ...baseProgression, 'rutinas-calentamiento']
+      : baseProgression;
+
   const targetSec = targetMinutes * 60;
-  // Allow longer individual drills when targeting 15-20 min or theory/cooldown
-  const maxItemSec = targetMinutes <= 5 ? 240 : targetMinutes === 10 ? 390 : 720;
+  const maxItemSec =
+    targetMinutes <= 5
+      ? 240
+      : targetMinutes <= 10
+        ? 420
+        : targetMinutes <= 15
+          ? 720
+          : targetMinutes <= 20
+            ? 960
+            : targetMinutes <= 30
+              ? 1320
+              : targetMinutes <= 45
+                ? 1800
+                : targetMinutes <= 60
+                  ? 2700
+                  : 4200; // 90-120 min: allows up to 60+ min full vocalization routines
 
   const chosen: VocalVideo[] = [];
   const usedIds = new Set<string>();
   let accSec = 0;
 
-  const pickForCategory = (catId: CategoryId): VocalVideo | null => {
+  const pickForCategory = (catId: CategoryId, preferLong = false): VocalVideo | null => {
+    const remainingSec = Math.max(180, targetSec * 1.12 - accSec);
+    const effectiveMaxSec = Math.min(maxItemSec, remainingSec);
+
     let candidates = eligible.filter(
       (v) =>
         (v.categoryId === catId || v.secondaryCategories.includes(catId)) &&
         !usedIds.has(v.id) &&
         v.durationSeconds >= 35 &&
-        v.durationSeconds <= maxItemSec
+        v.durationSeconds <= effectiveMaxSec
     );
 
-    // Fallback: relax duration ceiling if few items match
+    if (candidates.length === 0) {
+      candidates = eligible.filter(
+        (v) =>
+          (v.categoryId === catId || v.secondaryCategories.includes(catId)) &&
+          !usedIds.has(v.id) &&
+          v.durationSeconds >= 35 &&
+          v.durationSeconds <= maxItemSec
+      );
+    }
     if (candidates.length === 0) {
       candidates = eligible.filter(
         (v) =>
@@ -374,11 +422,9 @@ export function generateTargetedRoutine(
     }
     if (candidates.length === 0) return null;
 
-    // Prioritize primary category match
     const primaryMatches = candidates.filter((c) => c.categoryId === catId);
     let pool = primaryMatches.length > 0 ? primaryMatches : candidates;
 
-    // Prioritize focus keywords when defined (e.g., SOVT / cool-down / recovery)
     if (preset.preferKeywords) {
       const kwMatches = pool.filter((c) =>
         preset.preferKeywords!.test(`${c.title} ${c.tags.join(' ')}`)
@@ -386,23 +432,31 @@ export function generateTargetedRoutine(
       if (kwMatches.length > 0) pool = kwMatches;
     }
 
-    // Prioritize exact voice match over general 'all'
     if (voicePreference !== 'any' && voicePreference !== 'all') {
       const voiceMatched = pool.filter((c) => c.voiceType === voicePreference);
       if (voiceMatched.length > 0) pool = voiceMatched;
     }
 
-    // Pick with slight randomization among top candidates so regenerating gives fresh combos
-    const top = pool
-      .slice()
-      .sort((a, b) => b.views - a.views)
-      .slice(0, Math.min(10, pool.length));
+    // In extended sessions, prefer longer videos (>= 6 min) when requested so sessions include long-form practice
+    if (preferLong) {
+      const longPool = pool.filter((c) => c.durationSeconds >= 360);
+      if (longPool.length > 0) pool = longPool;
+    }
+
+    const sorted = pool.slice().sort((a, b) => {
+      if (preferLong) return b.durationSeconds - a.durationSeconds || b.views - a.views;
+      return b.views - a.views;
+    });
+    const top = sorted.slice(0, Math.min(10, sorted.length));
     return top[Math.floor(Math.random() * top.length)];
   };
 
-  for (const catId of progression) {
+  // Pass 1: follow the pedagogical progression
+  for (let i = 0; i < progression.length; i++) {
     if (accSec >= targetSec * 0.95 && chosen.length >= 3) break;
-    const picked = pickForCategory(catId);
+    const catId = progression[i];
+    const preferLong = isExtendedSession && (i === 0 || i % 2 === 1);
+    const picked = pickForCategory(catId, preferLong);
     if (picked) {
       chosen.push(picked);
       usedIds.add(picked.id);
@@ -410,11 +464,28 @@ export function generateTargetedRoutine(
     }
   }
 
-  // If still noticeably shorter than target, top up with extra drills from the focus steps
+  // Pass 2: fill remaining duration cleanly for long sessions (up to 2 hours)
   let safety = 0;
-  while (accSec < targetSec * 0.8 && safety < 4) {
-    const catId = progression[Math.min(progression.length - 1, chosen.length % progression.length)];
-    const picked = pickForCategory(catId);
+  const maxExtraSteps = isExtendedSession ? 20 : 5;
+  while (accSec < targetSec * 0.88 && safety < maxExtraSteps) {
+    const catId = progression[safety % progression.length];
+    const preferLong = isExtendedSession && targetSec - accSec >= 600;
+    let picked = pickForCategory(catId, preferLong);
+
+    // If focus categories are exhausted in a very long 90–120m session, complement with full warmups/agility
+    if (!picked && isExtendedSession) {
+      const fallbackCats: CategoryId[] = [
+        'rutinas-calentamiento',
+        'voz-mixta-pasaje',
+        'agilidad-rango',
+        'resonancia-colocacion',
+        'tecnica-diccion-expresion',
+      ];
+      for (const fc of fallbackCats) {
+        picked = pickForCategory(fc, preferLong);
+        if (picked) break;
+      }
+    }
     if (!picked) break;
     chosen.push(picked);
     usedIds.add(picked.id);

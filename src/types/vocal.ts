@@ -33,6 +33,8 @@ export type SortOption =
 
 export type ViewMode = 'catalog' | 'favorites' | 'playlists' | 'history' | 'hidden';
 
+export type RoutineDurationMinutes = 5 | 10 | 15 | 20 | 30 | 45 | 60 | 90 | 120;
+
 export type RoutineFocusId =
   | 'equilibrada'
   | 'pre-actuacion'

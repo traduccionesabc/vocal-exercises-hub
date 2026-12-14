@@ -17,6 +17,7 @@ import type {
   CuratedPlaylist,
   FilterState,
   PracticeLogEntry,
+  RoutineDurationMinutes,
   RoutineFocusId,
   UserCatalogExport,
   ViewMode,
@@ -356,7 +357,7 @@ export function App() {
   const handleGenerateRoutine = (
     focus: RoutineFocusId,
     voice: VoiceType | 'any',
-    minutes: 5 | 10 | 15 | 20,
+    minutes: RoutineDurationMinutes,
     useAllChannels: boolean
   ) => {
     const pool = useAllChannels ? allVideos : channelScopedVideos;
