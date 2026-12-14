@@ -1,0 +1,825 @@
+{
+  "videos": [
+    {
+      "id": "cheryl-porter-AMflexH42G0",
+      "videoId": "AMflexH42G0",
+      "channelId": "cheryl-porter",
+      "orderIndex": 0,
+      "title": "High Notes Vocal Exercise w/Vocal Coach",
+      "originalTitle": "High Notes Vocal Exercise w/Vocal Coach",
+      "duration": "0:56",
+      "durationSeconds": 56,
+      "views": 888000,
+      "viewsLabel": "888 K",
+      "publishedTime": "hace 1 a",
+      "categoryId": "voz-de-cabeza",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-c-qin9xvSNY",
+      "videoId": "c-qin9xvSNY",
+      "channelId": "cheryl-porter",
+      "orderIndex": 1,
+      "title": "Vocal Exercise for SOPRANOS w/ Cheryl Porter Vocal Coach!!",
+      "originalTitle": "Vocal Exercise for SOPRANOS w/ Cheryl Porter Vocal Coach!!",
+      "duration": "0:56",
+      "durationSeconds": 56,
+      "views": 380000,
+      "viewsLabel": "380 K",
+      "publishedTime": "hace 1 a",
+      "categoryId": "voz-de-cabeza",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-1OJpJe-uTDk",
+      "videoId": "1OJpJe-uTDk",
+      "channelId": "cheryl-porter",
+      "orderIndex": 2,
+      "title": "Ed Sheeran SHAPE OF YOU Ejercicio vocal DÚO con entrenadora vocal",
+      "originalTitle": "Ed Sheeran SHAPE OF YOU Ejercicio vocal DÚO con entrenadora vocal",
+      "duration": "2:39",
+      "durationSeconds": 159,
+      "views": 14000000,
+      "viewsLabel": "14 M",
+      "publishedTime": "hace 2 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Dúo interactivo"
+      ]
+    },
+    {
+      "id": "cheryl-porter-Uih2B1A_Bf8",
+      "videoId": "Uih2B1A_Bf8",
+      "channelId": "cheryl-porter",
+      "orderIndex": 3,
+      "title": "Ejercicio vocal \"Singing Shop\"",
+      "originalTitle": "Ejercicio vocal \"Singing Shop\"",
+      "duration": "1:30",
+      "durationSeconds": 90,
+      "views": 4200000,
+      "viewsLabel": "4,2 M",
+      "publishedTime": "hace 2 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-PQynEer2JAY",
+      "videoId": "PQynEer2JAY",
+      "channelId": "cheryl-porter",
+      "orderIndex": 4,
+      "title": "Ejercicio Vocal \"Symphony!",
+      "originalTitle": "Ejercicio Vocal \"Symphony!",
+      "duration": "2:52",
+      "durationSeconds": 172,
+      "views": 23000000,
+      "viewsLabel": "23 M",
+      "publishedTime": "hace 2 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-nuvpQJppx_U",
+      "videoId": "nuvpQJppx_U",
+      "channelId": "cheryl-porter",
+      "orderIndex": 5,
+      "title": "Vocal Coach Teaches How To Stop Cracking - Vocal Exercise",
+      "originalTitle": "Vocal Coach Teaches How To Stop Cracking - Vocal Exercise",
+      "duration": "0:48",
+      "durationSeconds": 48,
+      "views": 5200000,
+      "viewsLabel": "5,2 M",
+      "publishedTime": "hace 2 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Passaggio / Quiebres"
+      ]
+    },
+    {
+      "id": "cheryl-porter-NO3Iw6bvYsQ",
+      "videoId": "NO3Iw6bvYsQ",
+      "channelId": "cheryl-porter",
+      "orderIndex": 6,
+      "title": "Ejercicio de HABILIDAD VOCAL DUETO con Vocal Coach Cheryl Porter",
+      "originalTitle": "Ejercicio de HABILIDAD VOCAL DUETO con Vocal Coach Cheryl Porter",
+      "duration": "2:29",
+      "durationSeconds": 149,
+      "views": 6500000,
+      "viewsLabel": "6,5 M",
+      "publishedTime": "hace 3 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Agilidad / Riffs",
+        "Dúo interactivo"
+      ]
+    },
+    {
+      "id": "cheryl-porter-9dVW9E40-Gw",
+      "videoId": "9dVW9E40-Gw",
+      "channelId": "cheryl-porter",
+      "orderIndex": 7,
+      "title": "Nuevo entrenamiento de voz de 10 minutos con entrenador vocal (¡para todos los niveles!)",
+      "originalTitle": "Nuevo entrenamiento de voz de 10 minutos con entrenador vocal (¡para todos los niveles!)",
+      "duration": "10:59",
+      "durationSeconds": 659,
+      "views": 10000000,
+      "viewsLabel": "10 M",
+      "publishedTime": "hace 3 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-1XHXezdnL0A",
+      "videoId": "1XHXezdnL0A",
+      "channelId": "cheryl-porter",
+      "orderIndex": 8,
+      "title": "¡ENTRENAMIENTO VOCAL DE 10 MINUTOS! (subtítulos)",
+      "originalTitle": "¡ENTRENAMIENTO VOCAL DE 10 MINUTOS! (subtítulos)",
+      "duration": "10:17",
+      "durationSeconds": 617,
+      "views": 32000000,
+      "viewsLabel": "32 M",
+      "publishedTime": "hace 6 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-N50kF0FE3hM",
+      "videoId": "N50kF0FE3hM",
+      "channelId": "cheryl-porter",
+      "orderIndex": 9,
+      "title": "10 Minutos de Entrenamiento Vocal Superintensivo",
+      "originalTitle": "10 Minutos de Entrenamiento Vocal Superintensivo",
+      "duration": "10:40",
+      "durationSeconds": 640,
+      "views": 9200000,
+      "viewsLabel": "9,2 M",
+      "publishedTime": "hace 5 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "advanced",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-ex1f8X4MOcs",
+      "videoId": "ex1f8X4MOcs",
+      "channelId": "cheryl-porter",
+      "orderIndex": 10,
+      "title": "My BIRTHDAY Vocal Workout! Vocal Agility Exercise",
+      "originalTitle": "My BIRTHDAY Vocal Workout! Vocal Agility Exercise",
+      "duration": "4:20",
+      "durationSeconds": 260,
+      "views": 2200000,
+      "viewsLabel": "2,2 M",
+      "publishedTime": "hace 5 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Agilidad / Riffs"
+      ]
+    },
+    {
+      "id": "cheryl-porter-nBQH1c20xbs",
+      "videoId": "nBQH1c20xbs",
+      "channelId": "cheryl-porter",
+      "orderIndex": 11,
+      "title": "Happy Joyful Vocal Warmup - Ejercicio vocal",
+      "originalTitle": "Happy Joyful Vocal Warmup - Ejercicio vocal",
+      "duration": "2:51",
+      "durationSeconds": 171,
+      "views": 3200000,
+      "viewsLabel": "3,2 M",
+      "publishedTime": "hace 5 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-pj219prQH00",
+      "videoId": "pj219prQH00",
+      "channelId": "cheryl-porter",
+      "orderIndex": 12,
+      "title": "Ejercicio vocal \"Hippity Hop Dance\" con la entrenadora vocal Cheryl Porter",
+      "originalTitle": "Ejercicio vocal \"Hippity Hop Dance\" con la entrenadora vocal Cheryl Porter",
+      "duration": "5:04",
+      "durationSeconds": 304,
+      "views": 1500000,
+      "viewsLabel": "1,5 M",
+      "publishedTime": "hace 5 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-FK6AK2M65Q8",
+      "videoId": "FK6AK2M65Q8",
+      "channelId": "cheryl-porter",
+      "orderIndex": 13,
+      "title": "Vocal Warmup in a CUP! Tip Practice In SILENCE",
+      "originalTitle": "Vocal Warmup in a CUP! Tip Practice In SILENCE",
+      "duration": "2:24",
+      "durationSeconds": 144,
+      "views": 239000,
+      "viewsLabel": "239 K",
+      "publishedTime": "hace 5 a",
+      "categoryId": "resonancia-colocacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Lip Trills / SOVT"
+      ]
+    },
+    {
+      "id": "cheryl-porter-1KMnrlLflv0",
+      "videoId": "1KMnrlLflv0",
+      "channelId": "cheryl-porter",
+      "orderIndex": 14,
+      "title": "Merry Christmas VOCAL Registers Exercise",
+      "originalTitle": "Merry Christmas VOCAL Registers Exercise",
+      "duration": "5:15",
+      "durationSeconds": 315,
+      "views": 1400000,
+      "viewsLabel": "1,4 M",
+      "publishedTime": "hace 5 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-vZVv_ecG5OM",
+      "videoId": "vZVv_ecG5OM",
+      "channelId": "cheryl-porter",
+      "orderIndex": 15,
+      "title": "Cuarentena: Ejercicios Vocales Parte 1 (subtítulos)",
+      "originalTitle": "Cuarentena: Ejercicios Vocales Parte 1 (subtítulos)",
+      "duration": "4:01",
+      "durationSeconds": 241,
+      "views": 2100000,
+      "viewsLabel": "2,1 M",
+      "publishedTime": "hace 6 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [
+        "tecnica-diccion-expresion"
+      ],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocales"
+      ]
+    },
+    {
+      "id": "cheryl-porter-VIkIGmtN_1Q",
+      "videoId": "VIkIGmtN_1Q",
+      "channelId": "cheryl-porter",
+      "orderIndex": 16,
+      "title": "HAVANA Vocal Workout - Cheryl Porter vocal coach",
+      "originalTitle": "HAVANA Vocal Workout - Cheryl Porter vocal coach",
+      "duration": "2:17",
+      "durationSeconds": 137,
+      "views": 5300000,
+      "viewsLabel": "5,3 M",
+      "publishedTime": "hace 8 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-ttsG90yZpGA",
+      "videoId": "ttsG90yZpGA",
+      "channelId": "cheryl-porter",
+      "orderIndex": 17,
+      "title": "Cheryl Porter Vocal Workout - Zara Larsson \"Symphony\"",
+      "originalTitle": "Cheryl Porter Vocal Workout - Zara Larsson \"Symphony\"",
+      "duration": "2:18",
+      "durationSeconds": 138,
+      "views": 3200000,
+      "viewsLabel": "3,2 M",
+      "publishedTime": "hace 8 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-tnPnoEhH_Bc",
+      "videoId": "tnPnoEhH_Bc",
+      "channelId": "cheryl-porter",
+      "orderIndex": 18,
+      "title": "DESPACITO Vocal Workout - Cheryl Porter vocal coach",
+      "originalTitle": "DESPACITO Vocal Workout - Cheryl Porter vocal coach",
+      "duration": "1:24",
+      "durationSeconds": 84,
+      "views": 2400000,
+      "viewsLabel": "2,4 M",
+      "publishedTime": "hace 8 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-1ZhZHVk687Y",
+      "videoId": "1ZhZHVk687Y",
+      "channelId": "cheryl-porter",
+      "orderIndex": 19,
+      "title": "¡Ejercicio vocal para lavarse las manos en 20 segundos! + Karaoke",
+      "originalTitle": "¡Ejercicio vocal para lavarse las manos en 20 segundos! + Karaoke",
+      "duration": "7:23",
+      "durationSeconds": 443,
+      "views": 747000,
+      "viewsLabel": "747 K",
+      "publishedTime": "hace 6 a",
+      "categoryId": "tecnica-diccion-expresion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Dúo interactivo"
+      ]
+    },
+    {
+      "id": "cheryl-porter--wQRr8NFIDI",
+      "videoId": "-wQRr8NFIDI",
+      "channelId": "cheryl-porter",
+      "orderIndex": 20,
+      "title": "Ejercicio para agilidad, registros y conexión de vocales (Subtítulos).",
+      "originalTitle": "Ejercicio para agilidad, registros y conexión de vocales (Subtítulos).",
+      "duration": "5:07",
+      "durationSeconds": 307,
+      "views": 2700000,
+      "viewsLabel": "2,7 M",
+      "publishedTime": "hace 9 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [
+        "tecnica-diccion-expresion"
+      ],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Agilidad / Riffs",
+        "Vocales"
+      ]
+    },
+    {
+      "id": "cheryl-porter-uFznyTlHmr0",
+      "videoId": "uFznyTlHmr0",
+      "channelId": "cheryl-porter",
+      "orderIndex": 21,
+      "title": "Súper Diafragma: entrenamiento vocal de Cheryl Porter (subtítulos).",
+      "originalTitle": "Súper Diafragma: entrenamiento vocal de Cheryl Porter (subtítulos).",
+      "duration": "4:17",
+      "durationSeconds": 257,
+      "views": 2100000,
+      "viewsLabel": "2,1 M",
+      "publishedTime": "hace 9 a",
+      "categoryId": "respiracion-apoyo",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Respiración / Apoyo"
+      ]
+    },
+    {
+      "id": "cheryl-porter-sQ3baJyY2Pw",
+      "videoId": "sQ3baJyY2Pw",
+      "channelId": "cheryl-porter",
+      "orderIndex": 22,
+      "title": "Cheryl Porter Vocal Workout - Pronuncia Inglese scioglilingua",
+      "originalTitle": "Cheryl Porter Vocal Workout - Pronuncia Inglese scioglilingua",
+      "duration": "3:21",
+      "durationSeconds": 201,
+      "views": 771000,
+      "viewsLabel": "771 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "tecnica-diccion-expresion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Dicción / Articulación"
+      ]
+    },
+    {
+      "id": "cheryl-porter-VIef725pQzI",
+      "videoId": "VIef725pQzI",
+      "channelId": "cheryl-porter",
+      "orderIndex": 23,
+      "title": "Agilidad vocal (subtítulos) Cheryl Porter Vocal Workout",
+      "originalTitle": "Agilidad vocal (subtítulos) Cheryl Porter Vocal Workout",
+      "duration": "3:09",
+      "durationSeconds": 189,
+      "views": 891000,
+      "viewsLabel": "891 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Agilidad / Riffs"
+      ]
+    },
+    {
+      "id": "cheryl-porter-IwvHxM_sb-k",
+      "videoId": "IwvHxM_sb-k",
+      "channelId": "cheryl-porter",
+      "orderIndex": 24,
+      "title": "Cheryl Porter Entrenamiento vocal - Voz mixta",
+      "originalTitle": "Cheryl Porter Entrenamiento vocal - Voz mixta",
+      "duration": "4:04",
+      "durationSeconds": 244,
+      "views": 856000,
+      "viewsLabel": "856 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-XROjVSBb5tc",
+      "videoId": "XROjVSBb5tc",
+      "channelId": "cheryl-porter",
+      "orderIndex": 25,
+      "title": "Sentire il Tempo mentre si canta (battere sul 2 e sul 4) - Cheryl Porter vocal coach",
+      "originalTitle": "Sentire il Tempo mentre si canta (battere sul 2 e sul 4) - Cheryl Porter vocal coach",
+      "duration": "10:03",
+      "durationSeconds": 603,
+      "views": 268000,
+      "viewsLabel": "268 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "tecnica-diccion-expresion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-FrHO69k4bxM",
+      "videoId": "FrHO69k4bxM",
+      "channelId": "cheryl-porter",
+      "orderIndex": 26,
+      "title": "Técnica vocal en la playa (ES subtítulos) Cheryl Porter vocal coach",
+      "originalTitle": "Técnica vocal en la playa (ES subtítulos) Cheryl Porter vocal coach",
+      "duration": "7:11",
+      "durationSeconds": 431,
+      "views": 679000,
+      "viewsLabel": "679 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "tecnica-diccion-expresion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-Kyo6UJMwXpY",
+      "videoId": "Kyo6UJMwXpY",
+      "channelId": "cheryl-porter",
+      "orderIndex": 27,
+      "title": "DUET The ARTICULATION SONG w/ Vocal Coach!!",
+      "originalTitle": "DUET The ARTICULATION SONG w/ Vocal Coach!!",
+      "duration": "2:33",
+      "durationSeconds": 153,
+      "views": 448000,
+      "viewsLabel": "448 K",
+      "publishedTime": "hace 1 a",
+      "categoryId": "tecnica-diccion-expresion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Dicción / Articulación",
+        "Dúo interactivo"
+      ]
+    },
+    {
+      "id": "cheryl-porter-Sm8bHo04Z5k",
+      "videoId": "Sm8bHo04Z5k",
+      "channelId": "cheryl-porter",
+      "orderIndex": 28,
+      "title": "WORLDS most VIRAL Vocal Exercise w/#1 VOCAL COACH",
+      "originalTitle": "WORLDS most VIRAL Vocal Exercise w/#1 VOCAL COACH",
+      "duration": "2:46",
+      "durationSeconds": 166,
+      "views": 644000,
+      "viewsLabel": "644 K",
+      "publishedTime": "hace 1 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-BLxwRhwMItM",
+      "videoId": "BLxwRhwMItM",
+      "channelId": "cheryl-porter",
+      "orderIndex": 29,
+      "title": "10 Minute Daily VOCAL WORKOUT (For Singing All Levels!)",
+      "originalTitle": "10 Minute Daily VOCAL WORKOUT (For Singing All Levels!)",
+      "duration": "10:39",
+      "durationSeconds": 639,
+      "views": 1000000,
+      "viewsLabel": "1 M",
+      "publishedTime": "hace 1 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-6tbii7Azhzg",
+      "videoId": "6tbii7Azhzg",
+      "channelId": "cheryl-porter",
+      "orderIndex": 30,
+      "title": "10 Minute Vocal Workout for SINGERS w/Cheryl Porter Vocal Coach",
+      "originalTitle": "10 Minute Vocal Workout for SINGERS w/Cheryl Porter Vocal Coach",
+      "duration": "9:51",
+      "durationSeconds": 591,
+      "views": 454000,
+      "viewsLabel": "454 K",
+      "publishedTime": "hace 2 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-rIwVMqGV4J0",
+      "videoId": "rIwVMqGV4J0",
+      "channelId": "cheryl-porter",
+      "orderIndex": 31,
+      "title": "PART 2! Girl Like You Vocal Exercise w/Cheryl Porter Vocal Coach",
+      "originalTitle": "PART 2! Girl Like You Vocal Exercise w/Cheryl Porter Vocal Coach",
+      "duration": "1:12",
+      "durationSeconds": 72,
+      "views": 107000,
+      "viewsLabel": "107 K",
+      "publishedTime": "hace 3 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-pi6Um60QjwY",
+      "videoId": "pi6Um60QjwY",
+      "channelId": "cheryl-porter",
+      "orderIndex": 32,
+      "title": "3 Part HARMONY Vocal Exercise w/ Vocal Coach",
+      "originalTitle": "3 Part HARMONY Vocal Exercise w/ Vocal Coach",
+      "duration": "1:45",
+      "durationSeconds": 105,
+      "views": 46000,
+      "viewsLabel": "46 K",
+      "publishedTime": "hace 3 a",
+      "categoryId": "oido-solfeo",
+      "secondaryCategories": [],
+      "format": "theory_ear",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Armonías / Oído"
+      ]
+    },
+    {
+      "id": "cheryl-porter-BZe1RRlBvws",
+      "videoId": "BZe1RRlBvws",
+      "channelId": "cheryl-porter",
+      "orderIndex": 33,
+      "title": "Top Vocal Coach SINGS Vocal Warmup Exercise",
+      "originalTitle": "Top Vocal Coach SINGS Vocal Warmup Exercise",
+      "duration": "1:26",
+      "durationSeconds": 86,
+      "views": 76000,
+      "viewsLabel": "76 K",
+      "publishedTime": "hace 3 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Vocal Workout"
+      ]
+    },
+    {
+      "id": "cheryl-porter-0pemwNvczYY",
+      "videoId": "0pemwNvczYY",
+      "channelId": "cheryl-porter",
+      "orderIndex": 34,
+      "title": "\"GIRL LIKE YOU\" ejercicio de agilidad vocal para CANTANTES con Vocal Coach Cheryl Porter",
+      "originalTitle": "\"GIRL LIKE YOU\" ejercicio de agilidad vocal para CANTANTES con Vocal Coach Cheryl Porter",
+      "duration": "3:25",
+      "durationSeconds": 205,
+      "views": 12000000,
+      "viewsLabel": "12 M",
+      "publishedTime": "hace 3 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [
+        "agilidad-rango"
+      ],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Agilidad / Riffs"
+      ]
+    },
+    {
+      "id": "cheryl-porter-H15miEkBWnM",
+      "videoId": "H15miEkBWnM",
+      "channelId": "cheryl-porter",
+      "orderIndex": 35,
+      "title": "Creep Radiohead - entrenamiento vocal (subtítulos)",
+      "originalTitle": "Creep Radiohead - entrenamiento vocal (subtítulos)",
+      "duration": "5:44",
+      "durationSeconds": 344,
+      "views": 829000,
+      "viewsLabel": "829 K",
+      "publishedTime": "hace 6 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "cheryl-porter-vdKJjLRNuOw",
+      "videoId": "vdKJjLRNuOw",
+      "channelId": "cheryl-porter",
+      "orderIndex": 36,
+      "title": "Ejercicios de respiración Boxeo para cantantes, con entrenadora vocal (Subtítulos)",
+      "originalTitle": "Ejercicios de respiración Boxeo para cantantes, con entrenadora vocal (Subtítulos)",
+      "duration": "2:50",
+      "durationSeconds": 170,
+      "views": 972000,
+      "viewsLabel": "972 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "respiracion-apoyo",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Respiración / Apoyo"
+      ]
+    },
+    {
+      "id": "cheryl-porter-P3GBcyvZgFw",
+      "videoId": "P3GBcyvZgFw",
+      "channelId": "cheryl-porter",
+      "orderIndex": 37,
+      "title": "Uptown Funk Vocal Workout at THE ROMAN COLOSSEUM - Cheryl Porter vocal coach",
+      "originalTitle": "Uptown Funk Vocal Workout at THE ROMAN COLOSSEUM - Cheryl Porter vocal coach",
+      "duration": "5:14",
+      "durationSeconds": 314,
+      "views": 414000,
+      "viewsLabel": "414 K",
+      "publishedTime": "hace 8 a",
+      "categoryId": "riffs-improvisacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "PLFa30AX3rQ85fswgA9A74Qtgcgt7OJ7wV",
+      "channelId": "cheryl-porter",
+      "title": "Cheryl Porter Vocal Workout - Exercises",
+      "url": "https://www.youtube.com/playlist?list=PLFa30AX3rQ85fswgA9A74Qtgcgt7OJ7wV",
+      "videoCount": 29,
+      "categoryId": "rutinas-calentamiento"
+    }
+  ]
+}

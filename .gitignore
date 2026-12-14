@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.portable-tmp/
+.firebase/
+*.tsbuildinfo
+.DS_Store
+*.local

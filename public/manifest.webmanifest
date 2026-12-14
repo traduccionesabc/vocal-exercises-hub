@@ -1,0 +1,20 @@
+{
+  "name": "VocalHub — Biblioteca de Ejercicios de Canto",
+  "short_name": "VocalHub",
+  "description": "Biblioteca multi-canal de ejercicios vocales organizados por categorías universales de canto.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#121110",
+  "theme_color": "#121110",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

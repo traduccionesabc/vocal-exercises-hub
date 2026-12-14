@@ -1,0 +1,463 @@
+{
+  "videos": [
+    {
+      "id": "areh-i40CIuBWhjM",
+      "videoId": "i40CIuBWhjM",
+      "channelId": "areh",
+      "orderIndex": 0,
+      "title": "Escala mujer -5 notas - con agudos sostenido (instrucciones en descripción)",
+      "originalTitle": "Escala mujer -5 notas - con agudos sostenido (instrucciones en descripción)",
+      "duration": "4:22",
+      "durationSeconds": 262,
+      "views": 41000,
+      "viewsLabel": "41 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [
+        "voz-de-cabeza"
+      ],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-ClOT-3YmeIw",
+      "videoId": "ClOT-3YmeIw",
+      "channelId": "areh",
+      "orderIndex": 1,
+      "title": "Escala hombre - 5 notas - agudo sostenido (instrucción en descripción)",
+      "originalTitle": "Escala hombre - 5 notas - agudo sostenido (instrucción en descripción)",
+      "duration": "4:22",
+      "durationSeconds": 262,
+      "views": 76000,
+      "viewsLabel": "76 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "male",
+      "level": "all",
+      "tags": [
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-ivNLwf-Tfe0",
+      "videoId": "ivNLwf-Tfe0",
+      "channelId": "areh",
+      "orderIndex": 2,
+      "title": "Escala Mujer - 5 notas (instrucciones en descripción)",
+      "originalTitle": "Escala Mujer - 5 notas (instrucciones en descripción)",
+      "duration": "3:38",
+      "durationSeconds": 218,
+      "views": 23000,
+      "viewsLabel": "23 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-SiFY7JOE9rE",
+      "videoId": "SiFY7JOE9rE",
+      "channelId": "areh",
+      "orderIndex": 3,
+      "title": "Escala hombre - 5 notas (instruciones en descripción)",
+      "originalTitle": "Escala hombre - 5 notas (instruciones en descripción)",
+      "duration": "3:38",
+      "durationSeconds": 218,
+      "views": 70000,
+      "viewsLabel": "70 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "male",
+      "level": "all",
+      "tags": [
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-PJ1OypiXGrQ",
+      "videoId": "PJ1OypiXGrQ",
+      "channelId": "areh",
+      "orderIndex": 4,
+      "title": "Escala invertida (instrucciones en descripción)",
+      "originalTitle": "Escala invertida (instrucciones en descripción)",
+      "duration": "0:44",
+      "durationSeconds": 44,
+      "views": 22000,
+      "viewsLabel": "22 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "agilidad-rango",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-SATrcv1A_qc",
+      "videoId": "SATrcv1A_qc",
+      "channelId": "areh",
+      "orderIndex": 5,
+      "title": "Escala mujer - Passaggio (Instrucciones en descripción)",
+      "originalTitle": "Escala mujer - Passaggio (Instrucciones en descripción)",
+      "duration": "2:27",
+      "durationSeconds": 147,
+      "views": 25000,
+      "viewsLabel": "25 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [
+        "agilidad-rango"
+      ],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Passaggio / Quiebres",
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-giJt-rfFFV4",
+      "videoId": "giJt-rfFFV4",
+      "channelId": "areh",
+      "orderIndex": 6,
+      "title": "Escala hombre - Passaggio (instrucciones en descripción)",
+      "originalTitle": "Escala hombre - Passaggio (instrucciones en descripción)",
+      "duration": "2:27",
+      "durationSeconds": 147,
+      "views": 83000,
+      "viewsLabel": "83 K",
+      "publishedTime": "hace 7 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [
+        "agilidad-rango"
+      ],
+      "format": "exercise",
+      "voiceType": "male",
+      "level": "all",
+      "tags": [
+        "Passaggio / Quiebres",
+        "Escala"
+      ]
+    },
+    {
+      "id": "areh-rq0Po5MUFXQ",
+      "videoId": "rq0Po5MUFXQ",
+      "channelId": "areh",
+      "orderIndex": 7,
+      "title": "Calentamiento Vocal para hombre (trabaja el anclaje de I)",
+      "originalTitle": "Calentamiento Vocal para hombre (trabaja el anclaje de I)",
+      "duration": "11:46",
+      "durationSeconds": 706,
+      "views": 1700000,
+      "viewsLabel": "1,7 M",
+      "publishedTime": "hace 10 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [
+        "resonancia-colocacion"
+      ],
+      "format": "routine",
+      "voiceType": "male",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Vocales"
+      ]
+    },
+    {
+      "id": "areh-d_RwD8Ufh6Y",
+      "videoId": "d_RwD8Ufh6Y",
+      "channelId": "areh",
+      "orderIndex": 8,
+      "title": "Calentamiento vocal mujer o reto para hombre (Trabajando anclaje de I)",
+      "originalTitle": "Calentamiento vocal mujer o reto para hombre (Trabajando anclaje de I)",
+      "duration": "11:46",
+      "durationSeconds": 706,
+      "views": 558000,
+      "viewsLabel": "558 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [
+        "resonancia-colocacion"
+      ],
+      "format": "routine",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Vocales"
+      ]
+    },
+    {
+      "id": "areh-F3_Ho3yq05I",
+      "videoId": "F3_Ho3yq05I",
+      "channelId": "areh",
+      "orderIndex": 9,
+      "title": "Calentamiento vocal AVANZADO - Voz preparada en 5 minutos",
+      "originalTitle": "Calentamiento vocal AVANZADO - Voz preparada en 5 minutos",
+      "duration": "6:49",
+      "durationSeconds": 409,
+      "views": 634000,
+      "viewsLabel": "634 K",
+      "publishedTime": "hace 8 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "advanced",
+      "tags": [
+        "Calentamiento diario"
+      ]
+    },
+    {
+      "id": "areh-1cc7IqtaQXM",
+      "videoId": "1cc7IqtaQXM",
+      "channelId": "areh",
+      "orderIndex": 10,
+      "title": "Borrar puentes o passagios - Quitar tensiones . Lip rolls 01",
+      "originalTitle": "Borrar puentes o passagios - Quitar tensiones . Lip rolls 01",
+      "duration": "6:06",
+      "durationSeconds": 366,
+      "views": 347000,
+      "viewsLabel": "347 K",
+      "publishedTime": "hace 11 a",
+      "categoryId": "resonancia-colocacion",
+      "secondaryCategories": [
+        "voz-mixta-pasaje"
+      ],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Lip Trills / SOVT",
+        "Relajación / Sin tensión",
+        "Passaggio / Quiebres"
+      ]
+    },
+    {
+      "id": "areh-dmec8f-vMRc",
+      "videoId": "dmec8f-vMRc",
+      "channelId": "areh",
+      "orderIndex": 11,
+      "title": "Cómo cantar sin Tensión: Teoría + Herramientas + Ejercicios",
+      "originalTitle": "Cómo cantar sin Tensión: Teoría + Herramientas + Ejercicios",
+      "duration": "14:27",
+      "durationSeconds": 867,
+      "views": 399000,
+      "viewsLabel": "399 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "resonancia-colocacion",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Relajación / Sin tensión"
+      ]
+    },
+    {
+      "id": "areh-9cZxZXr5Js0",
+      "videoId": "9cZxZXr5Js0",
+      "channelId": "areh",
+      "orderIndex": 12,
+      "title": "La voz mixta 2: La voz de faringe + Ejercicios",
+      "originalTitle": "La voz mixta 2: La voz de faringe + Ejercicios",
+      "duration": "9:57",
+      "durationSeconds": 597,
+      "views": 264000,
+      "viewsLabel": "264 K",
+      "publishedTime": "hace 11 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": []
+    },
+    {
+      "id": "areh-PX4V2349nn0",
+      "videoId": "PX4V2349nn0",
+      "channelId": "areh",
+      "orderIndex": 13,
+      "title": "Aprender a cantar con voz potente - Ejercicios 1 ( El filo)",
+      "originalTitle": "Aprender a cantar con voz potente - Ejercicios 1 ( El filo)",
+      "duration": "7:23",
+      "durationSeconds": 443,
+      "views": 105000,
+      "viewsLabel": "105 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Belting / Potencia"
+      ]
+    },
+    {
+      "id": "areh-iY-QjSC_6M8",
+      "videoId": "iY-QjSC_6M8",
+      "channelId": "areh",
+      "orderIndex": 14,
+      "title": "Aprende a cantar con voz potente - Ejercicios 2",
+      "originalTitle": "Aprende a cantar con voz potente - Ejercicios 2",
+      "duration": "13:16",
+      "durationSeconds": 796,
+      "views": 107000,
+      "viewsLabel": "107 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Belting / Potencia"
+      ]
+    },
+    {
+      "id": "areh-rNiwGNOhTcY",
+      "videoId": "rNiwGNOhTcY",
+      "channelId": "areh",
+      "orderIndex": 15,
+      "title": "Solo ejercicios - Voz potente 1-2-3-4 - Rutina diaria",
+      "originalTitle": "Solo ejercicios - Voz potente 1-2-3-4 - Rutina diaria",
+      "duration": "11:34",
+      "durationSeconds": 694,
+      "views": 561000,
+      "viewsLabel": "561 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "rutinas-calentamiento",
+      "secondaryCategories": [
+        "voz-mixta-pasaje"
+      ],
+      "format": "routine",
+      "voiceType": "all",
+      "level": "all",
+      "tags": [
+        "Calentamiento diario",
+        "Belting / Potencia"
+      ]
+    },
+    {
+      "id": "areh-OQoXNxWq1xs",
+      "videoId": "OQoXNxWq1xs",
+      "channelId": "areh",
+      "orderIndex": 16,
+      "title": "Cómo cantar con potencia sin esfuerzo - Belting fase 01 - Para hombres",
+      "originalTitle": "Cómo cantar con potencia sin esfuerzo - Belting fase 01 - Para hombres",
+      "duration": "20:00",
+      "durationSeconds": 1200,
+      "views": 624000,
+      "viewsLabel": "624 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "male",
+      "level": "advanced",
+      "tags": [
+        "Relajación / Sin tensión",
+        "Belting / Potencia"
+      ]
+    },
+    {
+      "id": "areh-wSN9RXoIFJw",
+      "videoId": "wSN9RXoIFJw",
+      "channelId": "areh",
+      "orderIndex": 17,
+      "title": "Cómo cantar con potencia sin esfuerzo - Belting fase 01 - Para mujeres",
+      "originalTitle": "Cómo cantar con potencia sin esfuerzo - Belting fase 01 - Para mujeres",
+      "duration": "19:00",
+      "durationSeconds": 1140,
+      "views": 133000,
+      "viewsLabel": "133 K",
+      "publishedTime": "hace 10 a",
+      "categoryId": "voz-mixta-pasaje",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "advanced",
+      "tags": [
+        "Relajación / Sin tensión",
+        "Belting / Potencia"
+      ]
+    },
+    {
+      "id": "areh-R1F6h3-t5E4",
+      "videoId": "R1F6h3-t5E4",
+      "channelId": "areh",
+      "orderIndex": 18,
+      "title": "Aprende a cantar sin forzar: Regulando la presión subglótica - hombres",
+      "originalTitle": "Aprende a cantar sin forzar: Regulando la presión subglótica - hombres",
+      "duration": "13:56",
+      "durationSeconds": 836,
+      "views": 457000,
+      "viewsLabel": "457 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "respiracion-apoyo",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "male",
+      "level": "all",
+      "tags": [
+        "Respiración / Apoyo"
+      ]
+    },
+    {
+      "id": "areh-WETiPk3pxMg",
+      "videoId": "WETiPk3pxMg",
+      "channelId": "areh",
+      "orderIndex": 19,
+      "title": "Aprende a cantar sin forzar: Regulando la presión subglótica - Mujeres",
+      "originalTitle": "Aprende a cantar sin forzar: Regulando la presión subglótica - Mujeres",
+      "duration": "13:20",
+      "durationSeconds": 800,
+      "views": 82000,
+      "viewsLabel": "82 K",
+      "publishedTime": "hace 9 a",
+      "categoryId": "respiracion-apoyo",
+      "secondaryCategories": [],
+      "format": "exercise",
+      "voiceType": "female",
+      "level": "all",
+      "tags": [
+        "Respiración / Apoyo"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "PLw8zY1rOoReY42bpzMuB1BHydts_-0KHS",
+      "channelId": "areh",
+      "title": "Escalas para entrenar",
+      "url": "https://www.youtube.com/playlist?list=PLw8zY1rOoReY42bpzMuB1BHydts_-0KHS",
+      "videoCount": 7,
+      "categoryId": "agilidad-rango"
+    },
+    {
+      "id": "PLw8zY1rOoReY0WEzXDKpKMAPvC6EJ1gtB",
+      "channelId": "areh",
+      "title": "Calentamientos",
+      "url": "https://www.youtube.com/playlist?list=PLw8zY1rOoReY0WEzXDKpKMAPvC6EJ1gtB",
+      "videoCount": 3,
+      "categoryId": "rutinas-calentamiento"
+    }
+  ]
+}
